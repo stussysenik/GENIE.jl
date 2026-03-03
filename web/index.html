@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GENIE Flight Deck</title>
+  <meta name="description" content="Mission-control DJ intelligence console with transition optimization and 14 parallel reasoning layers.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-radar bg-radar-a" aria-hidden="true"></div>
+  <div class="bg-radar bg-radar-b" aria-hidden="true"></div>
+
+  <header class="masthead reveal">
+    <div class="mission-left">
+      <p class="program">GENIE.jl // FLIGHT DECK</p>
+      <h1>Autonomous DJ Mission Control</h1>
+      <p class="subline">Genre intelligence, transition safety, and energy-flight optimization under formal proof constraints.</p>
+    </div>
+    <div class="mission-right">
+      <div class="status-strip">
+        <span class="status-dot nominal"></span>
+        <span class="status-text">MISSION NOMINAL</span>
+      </div>
+      <div class="clock-grid">
+        <article class="clock-card">
+          <p class="label">Mission Time</p>
+          <p class="value mono" id="mission-time">T+00:00:00</p>
+        </article>
+        <article class="clock-card">
+          <p class="label">Transition Score</p>
+          <p class="value" id="mission-score">0.000</p>
+        </article>
+        <article class="clock-card">
+          <p class="label">Risk Index</p>
+          <p class="value" id="mission-risk">LOW</p>
+        </article>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel deck reveal" id="deck-a-panel">
+      <div class="panel-head">
+        <h2>Deck A / Live Emitter</h2>
+        <span class="tag">Source</span>
+      </div>
+      <p class="track-name" id="deck-a-title">-</p>
+      <p class="track-meta" id="deck-a-meta">-</p>
+      <div class="metrics">
+        <div class="metric">
+          <p class="metric-label">BPM</p>
+          <p class="metric-value" id="deck-a-bpm">-</p>
+        </div>
+        <div class="metric">
+          <p class="metric-label">Key</p>
+          <p class="metric-value" id="deck-a-key">-</p>
+        </div>
+        <div class="metric">
+          <p class="metric-label">LUFS</p>
+          <p class="metric-value" id="deck-a-lufs">-</p>
+        </div>
+        <div class="metric">
+          <p class="metric-label">Energy</p>
+          <p class="metric-value" id="deck-a-energy">-</p>
+        </div>
+      </div>
+      <div class="bars">
+        <div class="bar-row"><span>Energy Bus</span><div class="bar"><i id="deck-a-energy-bar"></i></div></div>
+        <div class="bar-row"><span>Phase Lock</span><div class="bar"><i id="deck-a-phase-bar"></i></div></div>
+        <div class="bar-row"><span>Headroom</span><div class="bar"><i id="deck-a-headroom-bar"></i></div></div>
+      </div>
+    </section>
+
+    <section class="panel deck reveal" id="deck-b-panel">
+      <div class="panel-head">
+        <h2>Deck B / Candidate Injector</h2>
+        <span class="tag warn">Target</span>
+      </div>
+      <p class="track-name" id="deck-b-title">-</p>
+      <p class="track-meta" id="deck-b-meta">-</p>
+      <div class="metrics">
+        <div class="metric">
+          <p class="metric-label">BPM</p>
+          <p class="metric-value" id="deck-b-bpm">-</p>
+        </div>
+        <div class="metric">
+          <p class="metric-label">Key</p>
+          <p class="metric-value" id="deck-b-key">-</p>
+        </div>
+        <div class="metric">
+          <p class="metric-label">LUFS</p>
+          <p class="metric-value" id="deck-b-lufs">-</p>
+        </div>
+        <div class="metric">
+          <p class="metric-label">Energy</p>
+          <p class="metric-value" id="deck-b-energy">-</p>
+        </div>
+      </div>
+      <div class="bars">
+        <div class="bar-row"><span>Tempo Delta</span><div class="bar"><i id="deck-b-tempo-bar"></i></div></div>
+        <div class="bar-row"><span>Harmonic Fit</span><div class="bar"><i id="deck-b-harmonic-bar"></i></div></div>
+        <div class="bar-row"><span>Energy Fit</span><div class="bar"><i id="deck-b-energyfit-bar"></i></div></div>
+      </div>
+    </section>
+
+    <section class="panel matrix reveal">
+      <div class="panel-head">
+        <h2>Transition Optimizer Matrix</h2>
+        <span class="tag">Solver</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Track</th>
+              <th>BPM Shift</th>
+              <th>Harmonic</th>
+              <th>Energy</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="matrix-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel trajectory reveal">
+      <div class="panel-head">
+        <h2>Energy Flight Path</h2>
+        <span class="tag">Trajectory</span>
+      </div>
+      <svg id="trajectory-svg" viewBox="0 0 860 240" role="img" aria-label="Energy trajectory chart">
+        <g class="grid-lines" id="trajectory-grid"></g>
+        <polyline id="trajectory-target" class="line target" points=""></polyline>
+        <polyline id="trajectory-actual" class="line actual" points=""></polyline>
+      </svg>
+      <div class="legend">
+        <span><i class="legend-dot target"></i>Target Arc</span>
+        <span><i class="legend-dot actual"></i>Predicted Arc</span>
+      </div>
+    </section>
+
+    <section class="panel alerts reveal">
+      <div class="panel-head">
+        <h2>Anomaly + Safety Bus</h2>
+        <span class="tag danger">Live</span>
+      </div>
+      <ul id="alert-list" class="alert-list"></ul>
+    </section>
+
+    <section class="panel agents reveal">
+      <div class="panel-head">
+        <h2>14 Parallel Agent Layers</h2>
+        <span class="tag">Execution</span>
+      </div>
+      <div id="agent-grid" class="agent-grid"></div>
+    </section>
+
+    <section class="panel proofs reveal">
+      <div class="panel-head">
+        <h2>Category + Curry-Howard Constraint Plane</h2>
+        <span class="tag">Formal</span>
+      </div>
+      <div class="proof-cards">
+        <article>
+          <h3>Commutative Product</h3>
+          <p><code>A x B -> B x A</code> ensures reversible deck-role swaps.</p>
+<pre><code>product_commutes(pair::And{A,B})
+  = and_intro(pair.right, pair.left)</code></pre>
+        </article>
+        <article>
+          <h3>Currying Isomorphism</h3>
+          <p><code>((A x B)->C) ~= (A->B->C)</code> maps matrix solve to staged execution.</p>
+<pre><code>curry(f)   = a -> b -> f(and_intro(a,b))
+uncurry(f) = p -> f(p.left)(p.right)</code></pre>
+        </article>
+        <article>
+          <h3>Modus Ponens Gate</h3>
+          <p><code>A, (A->B) |- B</code> validates transition commitment logic.</p>
+<pre><code>modus_ponens(a, implication) = implication(a)</code></pre>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <p>GENIE Autonomous Performance Systems</p>
+    <p id="footer-state">Control link stable</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

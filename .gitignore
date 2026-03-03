@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Python local server artifacts
+__pycache__/
+
+# Node artifacts if used for frontend tooling
+node_modules/
+
+# Julia local depot/artefacts (project keeps Manifest.toml)
+.julia/

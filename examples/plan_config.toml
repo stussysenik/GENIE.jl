@@ -1,0 +1,5 @@
+duration_minutes = 90
+average_track_seconds = 360
+average_transition_seconds = 24
+narrative = "peak_time"
+target_peak = 0.88

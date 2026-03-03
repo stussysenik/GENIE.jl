@@ -1,0 +1,159 @@
+[[tracks]]
+track_id = "trk_tech_001"
+title = "Iron Pulse"
+artist = "Factory Unit"
+duration_seconds = 392.0
+musical_key = "8A"
+bpm = 129.8
+rms_dbfs = -9.6
+loudness_lufs = -7.8
+crest_factor_db = 9.4
+spectral_centroid_hz = 1810.0
+spectral_rolloff_hz = 6150.0
+transient_density = 9.1
+bass_ratio = 0.45
+high_ratio = 0.23
+rhythmic_stability = 0.89
+swing_ratio = 1.01
+energy_index = 0.88
+danceability = 0.86
+
+[[tracks]]
+track_id = "trk_house_001"
+title = "Late Platform"
+artist = "Metro Loop"
+duration_seconds = 378.0
+musical_key = "9A"
+bpm = 124.7
+rms_dbfs = -10.4
+loudness_lufs = -8.5
+crest_factor_db = 10.8
+spectral_centroid_hz = 1660.0
+spectral_rolloff_hz = 5620.0
+transient_density = 7.2
+bass_ratio = 0.41
+high_ratio = 0.22
+rhythmic_stability = 0.87
+swing_ratio = 1.04
+energy_index = 0.79
+danceability = 0.91
+
+[[tracks]]
+track_id = "trk_trance_001"
+title = "Neon Horizon"
+artist = "Arc Relay"
+duration_seconds = 442.0
+musical_key = "10A"
+bpm = 137.2
+rms_dbfs = -10.7
+loudness_lufs = -8.9
+crest_factor_db = 11.6
+spectral_centroid_hz = 2460.0
+spectral_rolloff_hz = 7210.0
+transient_density = 5.8
+bass_ratio = 0.34
+high_ratio = 0.32
+rhythmic_stability = 0.81
+swing_ratio = 0.98
+energy_index = 0.83
+danceability = 0.82
+
+[[tracks]]
+track_id = "trk_dnb_001"
+title = "Vector Break"
+artist = "Pulse Engine"
+duration_seconds = 356.0
+musical_key = "11A"
+bpm = 173.5
+rms_dbfs = -8.5
+loudness_lufs = -6.9
+crest_factor_db = 8.2
+spectral_centroid_hz = 2740.0
+spectral_rolloff_hz = 8040.0
+transient_density = 11.4
+bass_ratio = 0.40
+high_ratio = 0.35
+rhythmic_stability = 0.74
+swing_ratio = 1.07
+energy_index = 0.92
+danceability = 0.74
+
+[[tracks]]
+track_id = "trk_hiphop_001"
+title = "Concrete Swing"
+artist = "Block Scholar"
+duration_seconds = 244.0
+musical_key = "4A"
+bpm = 94.0
+rms_dbfs = -11.8
+loudness_lufs = -10.2
+crest_factor_db = 12.2
+spectral_centroid_hz = 1190.0
+spectral_rolloff_hz = 4620.0
+transient_density = 4.2
+bass_ratio = 0.55
+high_ratio = 0.13
+rhythmic_stability = 0.68
+swing_ratio = 1.12
+energy_index = 0.66
+danceability = 0.69
+
+[[tracks]]
+track_id = "trk_ambient_001"
+title = "Polar Air"
+artist = "Signal Garden"
+duration_seconds = 508.0
+musical_key = "7B"
+bpm = 82.0
+rms_dbfs = -20.1
+loudness_lufs = -17.7
+crest_factor_db = 14.8
+spectral_centroid_hz = 1410.0
+spectral_rolloff_hz = 4110.0
+transient_density = 1.2
+bass_ratio = 0.28
+high_ratio = 0.17
+rhythmic_stability = 0.34
+swing_ratio = 1.0
+energy_index = 0.28
+danceability = 0.31
+
+[[tracks]]
+track_id = "trk_dub_001"
+title = "Sub Pressure"
+artist = "Low-End Bureau"
+duration_seconds = 314.0
+musical_key = "2A"
+bpm = 143.0
+rms_dbfs = -8.8
+loudness_lufs = -7.2
+crest_factor_db = 9.0
+spectral_centroid_hz = 2190.0
+spectral_rolloff_hz = 6830.0
+transient_density = 8.7
+bass_ratio = 0.53
+high_ratio = 0.27
+rhythmic_stability = 0.79
+swing_ratio = 1.03
+energy_index = 0.88
+danceability = 0.66
+
+[[tracks]]
+track_id = "trk_house_002"
+title = "Sunrise Utility"
+artist = "Metro Loop"
+duration_seconds = 365.0
+musical_key = "8A"
+bpm = 122.5
+rms_dbfs = -11.1
+loudness_lufs = -9.0
+crest_factor_db = 11.1
+spectral_centroid_hz = 1580.0
+spectral_rolloff_hz = 5380.0
+transient_density = 6.5
+bass_ratio = 0.39
+high_ratio = 0.20
+rhythmic_stability = 0.85
+swing_ratio = 1.05
+energy_index = 0.73
+danceability = 0.88
