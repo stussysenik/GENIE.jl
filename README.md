@@ -1,5 +1,7 @@
 # GENIE.jl
 
+- edit: this was an attempt to use the Julia-fiest web framework and essentially code up the audio signature already
+
 `GENIE.jl` is an audio genre intelligence + DJ engineering toolkit in Julia.
 It models atomic sound-production units and uses them to drive:
 
